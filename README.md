@@ -1,6 +1,6 @@
-# ReliabilityAgent — AI Agent Reliability Analytics Platform
+# Portfolio Risk Agent — a reliable LLM agent with an evaluation layer
 
-A markets decision agent with a **first-class reliability and evaluation layer**.
+An LLM agent for portfolio risk & execution (VaR, P&L, market impact) where deterministic tools compute and an independent validator guarantees every number is grounded.
 
 **[Live Dashboard](https://ai-agent-reliability-analytics-platform-vf9ax5bva2amtifkmb5diq.streamlit.app/)** — View eval metrics, accuracy breakdowns, latency analysis, and ETL benchmark results.
 
