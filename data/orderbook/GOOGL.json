@@ -1,0 +1,90 @@
+{
+  "ticker": "GOOGL",
+  "mid_price": 140.0,
+  "spread_bps": 3.18,
+  "bids": [
+    {
+      "price": 139.98,
+      "quantity": 4961
+    },
+    {
+      "price": 139.96,
+      "quantity": 1489
+    },
+    {
+      "price": 139.93,
+      "quantity": 4272
+    },
+    {
+      "price": 139.91,
+      "quantity": 4857
+    },
+    {
+      "price": 139.89,
+      "quantity": 3713
+    },
+    {
+      "price": 139.87,
+      "quantity": 1927
+    },
+    {
+      "price": 139.84,
+      "quantity": 3452
+    },
+    {
+      "price": 139.82,
+      "quantity": 2050
+    },
+    {
+      "price": 139.8,
+      "quantity": 2298
+    },
+    {
+      "price": 139.78,
+      "quantity": 3142
+    }
+  ],
+  "asks": [
+    {
+      "price": 140.02,
+      "quantity": 1415
+    },
+    {
+      "price": 140.04,
+      "quantity": 1856
+    },
+    {
+      "price": 140.07,
+      "quantity": 4898
+    },
+    {
+      "price": 140.09,
+      "quantity": 1745
+    },
+    {
+      "price": 140.11,
+      "quantity": 3576
+    },
+    {
+      "price": 140.13,
+      "quantity": 3954
+    },
+    {
+      "price": 140.16,
+      "quantity": 1797
+    },
+    {
+      "price": 140.18,
+      "quantity": 1159
+    },
+    {
+      "price": 140.2,
+      "quantity": 3975
+    },
+    {
+      "price": 140.22,
+      "quantity": 2541
+    }
+  ],
+  "avg_daily_volume": 17025175
+}

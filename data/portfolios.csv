@@ -1,0 +1,18 @@
+portfolio_id,ticker,name,sector,quantity,avg_cost
+P001,JPM,JPMorgan Chase,Financials,2094,222.82
+P001,XOM,Exxon Mobil,Energy,1032,113.23
+P001,JNJ,Johnson & Johnson,Healthcare,7203,137.71
+P001,GS,Goldman Sachs,Financials,7882,394.05
+P002,GS,Goldman Sachs,Financials,1012,347.66
+P002,MSFT,Microsoft Corp.,Technology,5590,406.37
+P002,XOM,Exxon Mobil,Energy,2840,113.13
+P002,JNJ,Johnson & Johnson,Healthcare,6354,148.24
+P002,PFE,Pfizer Inc.,Healthcare,772,31.3
+P002,CVX,Chevron Corp.,Energy,9710,167.94
+P003,AAPL,Apple Inc.,Technology,4167,177.81
+P003,JPM,JPMorgan Chase,Financials,3325,193.22
+P003,MSFT,Microsoft Corp.,Technology,7978,328.92
+P003,GOOGL,Alphabet Inc.,Technology,1975,138.98
+P003,PG,Procter & Gamble,Consumer Staples,3369,168.15
+P003,XOM,Exxon Mobil,Energy,2346,103.02
+P003,GS,Goldman Sachs,Financials,1690,424.03

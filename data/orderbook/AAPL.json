@@ -1,0 +1,90 @@
+{
+  "ticker": "AAPL",
+  "mid_price": 185.0,
+  "spread_bps": 1.49,
+  "bids": [
+    {
+      "price": 184.99,
+      "quantity": 4186
+    },
+    {
+      "price": 184.97,
+      "quantity": 3497
+    },
+    {
+      "price": 184.96,
+      "quantity": 898
+    },
+    {
+      "price": 184.94,
+      "quantity": 2906
+    },
+    {
+      "price": 184.93,
+      "quantity": 4974
+    },
+    {
+      "price": 184.92,
+      "quantity": 579
+    },
+    {
+      "price": 184.9,
+      "quantity": 954
+    },
+    {
+      "price": 184.89,
+      "quantity": 2311
+    },
+    {
+      "price": 184.88,
+      "quantity": 3801
+    },
+    {
+      "price": 184.86,
+      "quantity": 2488
+    }
+  ],
+  "asks": [
+    {
+      "price": 185.01,
+      "quantity": 1661
+    },
+    {
+      "price": 185.03,
+      "quantity": 2326
+    },
+    {
+      "price": 185.04,
+      "quantity": 4862
+    },
+    {
+      "price": 185.06,
+      "quantity": 1230
+    },
+    {
+      "price": 185.07,
+      "quantity": 4358
+    },
+    {
+      "price": 185.08,
+      "quantity": 1233
+    },
+    {
+      "price": 185.1,
+      "quantity": 2021
+    },
+    {
+      "price": 185.11,
+      "quantity": 3550
+    },
+    {
+      "price": 185.12,
+      "quantity": 3275
+    },
+    {
+      "price": 185.14,
+      "quantity": 4798
+    }
+  ],
+  "avg_daily_volume": 8736201
+}

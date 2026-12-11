@@ -1,0 +1,90 @@
+{
+  "ticker": "XOM",
+  "mid_price": 105.0,
+  "spread_bps": 1.21,
+  "bids": [
+    {
+      "price": 104.99,
+      "quantity": 3548
+    },
+    {
+      "price": 104.99,
+      "quantity": 3655
+    },
+    {
+      "price": 104.98,
+      "quantity": 2962
+    },
+    {
+      "price": 104.97,
+      "quantity": 4829
+    },
+    {
+      "price": 104.97,
+      "quantity": 1534
+    },
+    {
+      "price": 104.96,
+      "quantity": 850
+    },
+    {
+      "price": 104.96,
+      "quantity": 4248
+    },
+    {
+      "price": 104.95,
+      "quantity": 2402
+    },
+    {
+      "price": 104.94,
+      "quantity": 2615
+    },
+    {
+      "price": 104.94,
+      "quantity": 3727
+    }
+  ],
+  "asks": [
+    {
+      "price": 105.01,
+      "quantity": 2025
+    },
+    {
+      "price": 105.01,
+      "quantity": 3224
+    },
+    {
+      "price": 105.02,
+      "quantity": 1204
+    },
+    {
+      "price": 105.03,
+      "quantity": 4360
+    },
+    {
+      "price": 105.03,
+      "quantity": 4140
+    },
+    {
+      "price": 105.04,
+      "quantity": 1394
+    },
+    {
+      "price": 105.04,
+      "quantity": 3941
+    },
+    {
+      "price": 105.05,
+      "quantity": 2061
+    },
+    {
+      "price": 105.06,
+      "quantity": 4065
+    },
+    {
+      "price": 105.06,
+      "quantity": 3035
+    }
+  ],
+  "avg_daily_volume": 5292390
+}

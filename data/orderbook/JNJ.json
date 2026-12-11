@@ -1,0 +1,90 @@
+{
+  "ticker": "JNJ",
+  "mid_price": 155.0,
+  "spread_bps": 1.83,
+  "bids": [
+    {
+      "price": 154.99,
+      "quantity": 1718
+    },
+    {
+      "price": 154.97,
+      "quantity": 1941
+    },
+    {
+      "price": 154.96,
+      "quantity": 2407
+    },
+    {
+      "price": 154.94,
+      "quantity": 3778
+    },
+    {
+      "price": 154.93,
+      "quantity": 2469
+    },
+    {
+      "price": 154.92,
+      "quantity": 3621
+    },
+    {
+      "price": 154.9,
+      "quantity": 4980
+    },
+    {
+      "price": 154.89,
+      "quantity": 1551
+    },
+    {
+      "price": 154.87,
+      "quantity": 3913
+    },
+    {
+      "price": 154.86,
+      "quantity": 2646
+    }
+  ],
+  "asks": [
+    {
+      "price": 155.01,
+      "quantity": 2043
+    },
+    {
+      "price": 155.03,
+      "quantity": 1517
+    },
+    {
+      "price": 155.04,
+      "quantity": 4943
+    },
+    {
+      "price": 155.06,
+      "quantity": 3465
+    },
+    {
+      "price": 155.07,
+      "quantity": 3401
+    },
+    {
+      "price": 155.08,
+      "quantity": 1311
+    },
+    {
+      "price": 155.1,
+      "quantity": 1199
+    },
+    {
+      "price": 155.11,
+      "quantity": 2222
+    },
+    {
+      "price": 155.13,
+      "quantity": 1203
+    },
+    {
+      "price": 155.14,
+      "quantity": 4658
+    }
+  ],
+  "avg_daily_volume": 9527002
+}

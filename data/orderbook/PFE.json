@@ -1,0 +1,90 @@
+{
+  "ticker": "PFE",
+  "mid_price": 28.0,
+  "spread_bps": 3.41,
+  "bids": [
+    {
+      "price": 28.0,
+      "quantity": 4138
+    },
+    {
+      "price": 27.99,
+      "quantity": 2279
+    },
+    {
+      "price": 27.99,
+      "quantity": 2367
+    },
+    {
+      "price": 27.98,
+      "quantity": 2252
+    },
+    {
+      "price": 27.98,
+      "quantity": 2609
+    },
+    {
+      "price": 27.97,
+      "quantity": 1618
+    },
+    {
+      "price": 27.97,
+      "quantity": 506
+    },
+    {
+      "price": 27.96,
+      "quantity": 1720
+    },
+    {
+      "price": 27.96,
+      "quantity": 4840
+    },
+    {
+      "price": 27.95,
+      "quantity": 1388
+    }
+  ],
+  "asks": [
+    {
+      "price": 28.0,
+      "quantity": 1031
+    },
+    {
+      "price": 28.01,
+      "quantity": 1919
+    },
+    {
+      "price": 28.01,
+      "quantity": 1733
+    },
+    {
+      "price": 28.02,
+      "quantity": 3247
+    },
+    {
+      "price": 28.02,
+      "quantity": 1512
+    },
+    {
+      "price": 28.03,
+      "quantity": 713
+    },
+    {
+      "price": 28.03,
+      "quantity": 682
+    },
+    {
+      "price": 28.04,
+      "quantity": 3986
+    },
+    {
+      "price": 28.04,
+      "quantity": 3577
+    },
+    {
+      "price": 28.05,
+      "quantity": 4323
+    }
+  ],
+  "avg_daily_volume": 4731035
+}

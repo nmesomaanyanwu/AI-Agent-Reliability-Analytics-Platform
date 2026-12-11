@@ -1,0 +1,321 @@
+[
+  {
+    "id": "var_01",
+    "type": "var",
+    "question": "What is the 1-day 95% historical VaR of portfolio P001?",
+    "portfolio_id": "P001",
+    "expected": {
+      "var_pct": 0.016274,
+      "var_dollar": 82453.56
+    },
+    "tolerance": 0.01
+  },
+  {
+    "id": "var_02",
+    "type": "var",
+    "question": "Compute the parametric VaR at 95% confidence for portfolio P001.",
+    "portfolio_id": "P001",
+    "expected": {
+      "var_pct": 0.017069,
+      "var_dollar": 86482.69
+    },
+    "tolerance": 0.01
+  },
+  {
+    "id": "var_03",
+    "type": "var",
+    "question": "What is the 1-day 95% historical VaR for portfolio P002?",
+    "portfolio_id": "P002",
+    "expected": {
+      "var_pct": 0.011013,
+      "var_dollar": 63361.47
+    },
+    "tolerance": 0.01
+  },
+  {
+    "id": "var_04",
+    "type": "var",
+    "question": "Calculate the 99% historical VaR of portfolio P001 in dollar terms.",
+    "portfolio_id": "P001",
+    "expected": {
+      "var_pct": 0.025744,
+      "var_dollar": 130438.15
+    },
+    "tolerance": 0.01
+  },
+  {
+    "id": "var_05",
+    "type": "var",
+    "question": "What is the parametric VaR at 95% for portfolio P002?",
+    "portfolio_id": "P002",
+    "expected": {
+      "var_pct": 0.011262,
+      "var_dollar": 64795.21
+    },
+    "tolerance": 0.01
+  },
+  {
+    "id": "var_06",
+    "type": "var",
+    "question": "Compare historical and parametric VaR for P001 at 95%. Which is higher?",
+    "portfolio_id": "P001",
+    "expected": {
+      "var_dollar": 82453.56
+    },
+    "tolerance": 0.05
+  },
+  {
+    "id": "var_07",
+    "type": "var",
+    "question": "What is the 95% historical VaR for portfolio P003?",
+    "portfolio_id": "P003",
+    "expected": {
+      "var_pct": 0.012822,
+      "var_dollar": 76531.75
+    },
+    "tolerance": 0.01
+  },
+  {
+    "id": "var_08",
+    "type": "var",
+    "question": "How much could portfolio P001 lose in a single day at 95% confidence using the historical method?",
+    "portfolio_id": "P001",
+    "expected": {
+      "var_dollar": 82453.56
+    },
+    "tolerance": 0.01
+  },
+  {
+    "id": "pnl_01",
+    "type": "pnl",
+    "question": "What's my P&L if JPM drops 3% and the rest is flat, for portfolio P001?",
+    "portfolio_id": "P001",
+    "expected": {
+      "total_pnl": -9160.41,
+      "pnl_pct": -0.1808
+    },
+    "tolerance": 0.01
+  },
+  {
+    "id": "pnl_02",
+    "type": "pnl",
+    "question": "If all positions in P001 drop 2%, what is the total P&L?",
+    "portfolio_id": "P001",
+    "expected": {
+      "total_pnl": -101333.52,
+      "pnl_pct": -2.0
+    },
+    "tolerance": 0.01
+  },
+  {
+    "id": "pnl_03",
+    "type": "pnl",
+    "question": "What happens to portfolio P002 if GS drops 5%?",
+    "portfolio_id": "P002",
+    "expected": {
+      "total_pnl": -22203.79,
+      "pnl_pct": -0.3859
+    },
+    "tolerance": 0.01
+  },
+  {
+    "id": "pnl_04",
+    "type": "pnl",
+    "question": "Compute the P&L impact on P001 if XOM rises 5% and JNJ drops 2%.",
+    "portfolio_id": "P001",
+    "expected": {
+      "total_pnl": -19444.77
+    },
+    "tolerance": 0.05
+  },
+  {
+    "id": "pnl_05",
+    "type": "pnl",
+    "question": "If JPM drops 1% in portfolio P001, what is the dollar impact?",
+    "portfolio_id": "P001",
+    "expected": {
+      "total_pnl": -3053.47
+    },
+    "tolerance": 0.01
+  },
+  {
+    "id": "pnl_06",
+    "type": "pnl",
+    "question": "What is the P&L of P002 if MSFT drops 3% and all others stay flat?",
+    "portfolio_id": "P002",
+    "expected": {
+      "total_pnl": -70348.47
+    },
+    "tolerance": 0.02
+  },
+  {
+    "id": "pnl_07",
+    "type": "pnl",
+    "question": "How much would P001 gain if GS rises 2%?",
+    "portfolio_id": "P001",
+    "expected": {
+      "total_pnl": 69174.01
+    },
+    "tolerance": 0.01
+  },
+  {
+    "id": "pnl_08",
+    "type": "pnl",
+    "question": "Stress test P002: all holdings drop 5%. What's the total loss?",
+    "portfolio_id": "P002",
+    "expected": {
+      "total_pnl": -287674.81,
+      "pnl_pct": -5.0
+    },
+    "tolerance": 0.01
+  },
+  {
+    "id": "impact_01",
+    "type": "execution",
+    "question": "What is the estimated market impact of selling 5,000 shares of AAPL using the linear model?",
+    "portfolio_id": "P001",
+    "expected": {
+      "impact_bps": 0.2862,
+      "estimated_cost": 26.47
+    },
+    "tolerance": 0.01
+  },
+  {
+    "id": "impact_02",
+    "type": "execution",
+    "question": "Estimate the execution impact of selling 5,000 AAPL shares using the square-root model.",
+    "portfolio_id": "P001",
+    "expected": {
+      "impact_bps": 0.5347,
+      "estimated_cost": 49.46
+    },
+    "tolerance": 0.01
+  },
+  {
+    "id": "impact_03",
+    "type": "execution",
+    "question": "Using the order book, what would be the impact of selling 5,000 shares of AAPL?",
+    "portfolio_id": "P001",
+    "expected": {
+      "impact_bps": 0.7165,
+      "estimated_cost": 66.28
+    },
+    "tolerance": 0.01
+  },
+  {
+    "id": "impact_04",
+    "type": "execution",
+    "question": "Can I buy 10,000 shares of JPM without moving the price more than 10 bps?",
+    "portfolio_id": "P001",
+    "expected": {
+      "impact_bps": 0.2551,
+      "estimated_cost": 49.74
+    },
+    "tolerance": 0.01
+  },
+  {
+    "id": "impact_05",
+    "type": "execution",
+    "question": "What's the market impact in bps for selling 5,000 AAPL shares across all three models?",
+    "portfolio_id": "P001",
+    "expected": {
+      "impact_bps": 0.2862
+    },
+    "tolerance": 0.10
+  },
+  {
+    "id": "impact_06",
+    "type": "execution",
+    "question": "Estimate the cost of selling 20,000 shares of GS using the linear impact model.",
+    "portfolio_id": "P001",
+    "expected": {
+      "impact_bps": 0.8927,
+      "estimated_cost": 714.13
+    },
+    "tolerance": 0.01
+  },
+  {
+    "id": "risk_01",
+    "type": "risk",
+    "question": "Which position contributes most to portfolio P001's risk?",
+    "portfolio_id": "P001",
+    "expected": {
+      "total_var": 90888.79,
+      "diversification_ratio": 0.7743
+    },
+    "tolerance": 0.01
+  },
+  {
+    "id": "risk_02",
+    "type": "risk",
+    "question": "Break down the risk contribution of each position in P001.",
+    "portfolio_id": "P001",
+    "expected": {
+      "total_var": 90888.79
+    },
+    "tolerance": 0.01
+  },
+  {
+    "id": "risk_03",
+    "type": "risk",
+    "question": "What is the diversification ratio of portfolio P001?",
+    "portfolio_id": "P001",
+    "expected": {
+      "diversification_ratio": 0.7743
+    },
+    "tolerance": 0.01
+  },
+  {
+    "id": "risk_04",
+    "type": "risk",
+    "question": "Compute the risk contribution for portfolio P002.",
+    "portfolio_id": "P002",
+    "expected": {
+      "total_var": 70244.70,
+      "diversification_ratio": 0.544
+    },
+    "tolerance": 0.01
+  },
+  {
+    "id": "risk_05",
+    "type": "risk",
+    "question": "What percentage of P001's total VaR comes from GS?",
+    "portfolio_id": "P001",
+    "expected": {
+      "total_var": 90888.79
+    },
+    "tolerance": 0.05
+  },
+  {
+    "id": "risk_06",
+    "type": "risk",
+    "question": "Is portfolio P001 well-diversified? Show the risk decomposition.",
+    "portfolio_id": "P001",
+    "expected": {
+      "diversification_ratio": 0.7743,
+      "total_var": 90888.79
+    },
+    "tolerance": 0.01
+  },
+  {
+    "id": "risk_07",
+    "type": "risk",
+    "question": "What is the total Value at Risk for P001 from the risk contribution analysis?",
+    "portfolio_id": "P001",
+    "expected": {
+      "total_var": 90888.79
+    },
+    "tolerance": 0.01
+  },
+  {
+    "id": "risk_08",
+    "type": "risk",
+    "question": "Show me the marginal risk contribution of each holding in portfolio P001.",
+    "portfolio_id": "P001",
+    "expected": {
+      "total_var": 90888.79,
+      "diversification_ratio": 0.7743
+    },
+    "tolerance": 0.02
+  }
+]

@@ -1,0 +1,90 @@
+{
+  "ticker": "PG",
+  "mid_price": 160.0,
+  "spread_bps": 1.62,
+  "bids": [
+    {
+      "price": 159.99,
+      "quantity": 4307
+    },
+    {
+      "price": 159.97,
+      "quantity": 3669
+    },
+    {
+      "price": 159.96,
+      "quantity": 1966
+    },
+    {
+      "price": 159.95,
+      "quantity": 1325
+    },
+    {
+      "price": 159.94,
+      "quantity": 943
+    },
+    {
+      "price": 159.92,
+      "quantity": 944
+    },
+    {
+      "price": 159.91,
+      "quantity": 2583
+    },
+    {
+      "price": 159.9,
+      "quantity": 1022
+    },
+    {
+      "price": 159.88,
+      "quantity": 3227
+    },
+    {
+      "price": 159.87,
+      "quantity": 4213
+    }
+  ],
+  "asks": [
+    {
+      "price": 160.01,
+      "quantity": 3821
+    },
+    {
+      "price": 160.03,
+      "quantity": 2210
+    },
+    {
+      "price": 160.04,
+      "quantity": 4597
+    },
+    {
+      "price": 160.05,
+      "quantity": 1060
+    },
+    {
+      "price": 160.06,
+      "quantity": 4878
+    },
+    {
+      "price": 160.08,
+      "quantity": 1969
+    },
+    {
+      "price": 160.09,
+      "quantity": 4112
+    },
+    {
+      "price": 160.1,
+      "quantity": 2095
+    },
+    {
+      "price": 160.12,
+      "quantity": 3401
+    },
+    {
+      "price": 160.13,
+      "quantity": 766
+    }
+  ],
+  "avg_daily_volume": 9605202
+}

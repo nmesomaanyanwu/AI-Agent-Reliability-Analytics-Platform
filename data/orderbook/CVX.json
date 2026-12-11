@@ -1,0 +1,90 @@
+{
+  "ticker": "CVX",
+  "mid_price": 155.0,
+  "spread_bps": 2.8,
+  "bids": [
+    {
+      "price": 154.98,
+      "quantity": 2921
+    },
+    {
+      "price": 154.96,
+      "quantity": 2992
+    },
+    {
+      "price": 154.93,
+      "quantity": 1489
+    },
+    {
+      "price": 154.91,
+      "quantity": 1993
+    },
+    {
+      "price": 154.89,
+      "quantity": 3582
+    },
+    {
+      "price": 154.87,
+      "quantity": 2756
+    },
+    {
+      "price": 154.85,
+      "quantity": 1053
+    },
+    {
+      "price": 154.83,
+      "quantity": 1767
+    },
+    {
+      "price": 154.8,
+      "quantity": 2652
+    },
+    {
+      "price": 154.78,
+      "quantity": 1069
+    }
+  ],
+  "asks": [
+    {
+      "price": 155.02,
+      "quantity": 4111
+    },
+    {
+      "price": 155.04,
+      "quantity": 3173
+    },
+    {
+      "price": 155.07,
+      "quantity": 4565
+    },
+    {
+      "price": 155.09,
+      "quantity": 4395
+    },
+    {
+      "price": 155.11,
+      "quantity": 1731
+    },
+    {
+      "price": 155.13,
+      "quantity": 4081
+    },
+    {
+      "price": 155.15,
+      "quantity": 3363
+    },
+    {
+      "price": 155.17,
+      "quantity": 1045
+    },
+    {
+      "price": 155.2,
+      "quantity": 1686
+    },
+    {
+      "price": 155.22,
+      "quantity": 3892
+    }
+  ],
+  "avg_daily_volume": 14718489
+}

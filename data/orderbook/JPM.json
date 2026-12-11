@@ -1,0 +1,90 @@
+{
+  "ticker": "JPM",
+  "mid_price": 195.0,
+  "spread_bps": 1.85,
+  "bids": [
+    {
+      "price": 194.98,
+      "quantity": 1795
+    },
+    {
+      "price": 194.96,
+      "quantity": 4927
+    },
+    {
+      "price": 194.95,
+      "quantity": 3409
+    },
+    {
+      "price": 194.93,
+      "quantity": 2854
+    },
+    {
+      "price": 194.91,
+      "quantity": 1013
+    },
+    {
+      "price": 194.89,
+      "quantity": 4606
+    },
+    {
+      "price": 194.87,
+      "quantity": 1997
+    },
+    {
+      "price": 194.86,
+      "quantity": 4059
+    },
+    {
+      "price": 194.84,
+      "quantity": 4574
+    },
+    {
+      "price": 194.82,
+      "quantity": 1426
+    }
+  ],
+  "asks": [
+    {
+      "price": 195.02,
+      "quantity": 2470
+    },
+    {
+      "price": 195.04,
+      "quantity": 2990
+    },
+    {
+      "price": 195.05,
+      "quantity": 4291
+    },
+    {
+      "price": 195.07,
+      "quantity": 3075
+    },
+    {
+      "price": 195.09,
+      "quantity": 1823
+    },
+    {
+      "price": 195.11,
+      "quantity": 3834
+    },
+    {
+      "price": 195.13,
+      "quantity": 3200
+    },
+    {
+      "price": 195.14,
+      "quantity": 740
+    },
+    {
+      "price": 195.16,
+      "quantity": 1727
+    },
+    {
+      "price": 195.18,
+      "quantity": 4562
+    }
+  ],
+  "avg_daily_volume": 19603067
+}

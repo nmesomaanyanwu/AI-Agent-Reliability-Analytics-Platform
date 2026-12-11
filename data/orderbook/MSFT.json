@@ -1,0 +1,90 @@
+{
+  "ticker": "MSFT",
+  "mid_price": 370.0,
+  "spread_bps": 4.76,
+  "bids": [
+    {
+      "price": 369.91,
+      "quantity": 2351
+    },
+    {
+      "price": 369.82,
+      "quantity": 4671
+    },
+    {
+      "price": 369.74,
+      "quantity": 3720
+    },
+    {
+      "price": 369.65,
+      "quantity": 587
+    },
+    {
+      "price": 369.56,
+      "quantity": 4089
+    },
+    {
+      "price": 369.47,
+      "quantity": 4554
+    },
+    {
+      "price": 369.38,
+      "quantity": 2857
+    },
+    {
+      "price": 369.3,
+      "quantity": 1387
+    },
+    {
+      "price": 369.21,
+      "quantity": 1313
+    },
+    {
+      "price": 369.12,
+      "quantity": 4305
+    }
+  ],
+  "asks": [
+    {
+      "price": 370.09,
+      "quantity": 4943
+    },
+    {
+      "price": 370.18,
+      "quantity": 3139
+    },
+    {
+      "price": 370.26,
+      "quantity": 2352
+    },
+    {
+      "price": 370.35,
+      "quantity": 3161
+    },
+    {
+      "price": 370.44,
+      "quantity": 988
+    },
+    {
+      "price": 370.53,
+      "quantity": 2946
+    },
+    {
+      "price": 370.62,
+      "quantity": 4340
+    },
+    {
+      "price": 370.7,
+      "quantity": 4859
+    },
+    {
+      "price": 370.79,
+      "quantity": 3837
+    },
+    {
+      "price": 370.88,
+      "quantity": 3438
+    }
+  ],
+  "avg_daily_volume": 3570339
+}

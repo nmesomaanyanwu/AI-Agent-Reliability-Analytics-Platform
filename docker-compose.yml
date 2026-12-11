@@ -1,0 +1,50 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - RA_ANTHROPIC_API_KEY=${RA_ANTHROPIC_API_KEY:-}
+      - RA_MONGODB_URI=mongodb://mongo:27017
+      - RA_POSTGRES_DSN=postgresql://postgres:postgres@postgres:5432/agent_telemetry
+      - RA_LLM_PROVIDER=anthropic
+    depends_on:
+      - mongo
+      - postgres
+    volumes:
+      - ./data:/app/data
+
+  postgres:
+    image: postgres:16
+    ports:
+      - "5432:5432"
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+      - POSTGRES_DB=agent_telemetry
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+      - ./etl/schema.sql:/docker-entrypoint-initdb.d/schema.sql
+
+  mongo:
+    image: mongo:7
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+  dashboard:
+    build: .
+    command: streamlit run dashboard/app.py --server.port 8501 --server.address 0.0.0.0
+    ports:
+      - "8501:8501"
+    environment:
+      - RA_MONGODB_URI=mongodb://mongo:27017
+      - RA_POSTGRES_DSN=postgresql://postgres:postgres@postgres:5432/agent_telemetry
+    depends_on:
+      - mongo
+      - postgres
+
+volumes:
+  mongo_data:
+  pg_data:
