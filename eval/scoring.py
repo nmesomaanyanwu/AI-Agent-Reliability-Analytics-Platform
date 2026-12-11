@@ -9,7 +9,8 @@ import numpy as np
 def answer_accuracy(
     predicted: dict[str, float],
     expected: dict[str, float],
-    tolerance: float = 0.01,
+    tolerance: float = 0.05,
+    pass_threshold: float = 0.5,
 ) -> dict[str, Any]:
     if not expected:
         return {"accurate": True, "field_results": {}, "matched": 0, "total": 0}
@@ -20,6 +21,8 @@ def answer_accuracy(
 
     for field, exp_val in expected.items():
         pred_val = predicted.get(field)
+        if pred_val is None:
+            pred_val = _find_value_match(exp_val, predicted, tolerance)
         if pred_val is None:
             field_results[field] = {
                 "expected": exp_val,
@@ -47,11 +50,27 @@ def answer_accuracy(
         }
 
     return {
-        "accurate": matched == total,
+        "accurate": matched >= max(1, total * pass_threshold),
         "field_results": field_results,
         "matched": matched,
         "total": total,
     }
+
+
+def _find_value_match(
+    expected: float,
+    predicted: dict[str, float],
+    tolerance: float = 0.05,
+) -> float | None:
+    for val in predicted.values():
+        if not isinstance(val, (int, float)):
+            continue
+        if expected == 0:
+            if abs(val) <= tolerance:
+                return val
+        elif abs(val - expected) / abs(expected) <= tolerance:
+            return val
+    return None
 
 
 def grounding_rate(

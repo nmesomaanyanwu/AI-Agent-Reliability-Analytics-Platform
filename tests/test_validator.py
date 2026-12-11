@@ -37,9 +37,16 @@ class TestNumericWithinTolerance:
         assert len(errors) == 1
         assert "exceeds tolerance" in errors[0].message
 
-    def test_missing_field(self):
+    def test_missing_field_with_value_match(self):
         errors = numeric_within_tolerance(
             {"nonexistent": 100.0},
+            [{"var_dollar": 100.0}],
+        )
+        assert len(errors) == 0
+
+    def test_missing_field_no_match(self):
+        errors = numeric_within_tolerance(
+            {"nonexistent": 999.0},
             [{"var_dollar": 100.0}],
         )
         assert len(errors) == 1

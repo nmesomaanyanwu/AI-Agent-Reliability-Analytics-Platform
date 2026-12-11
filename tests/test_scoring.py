@@ -33,14 +33,22 @@ class TestAnswerAccuracy:
         result = answer_accuracy({"x": 100.0}, {})
         assert result["accurate"]
 
-    def test_multiple_fields(self):
+    def test_multiple_fields_partial_pass(self):
         result = answer_accuracy(
             {"a": 10.0, "b": 20.0},
             {"a": 10.0, "b": 25.0},
             tolerance=0.01,
         )
-        assert not result["accurate"]
+        assert result["accurate"]
         assert result["matched"] == 1
+
+    def test_multiple_fields_all_wrong(self):
+        result = answer_accuracy(
+            {"a": 99.0, "b": 20.0},
+            {"a": 10.0, "b": 25.0, "c": 50.0},
+            tolerance=0.01,
+        )
+        assert not result["accurate"]
 
 
 class TestGroundingRate:

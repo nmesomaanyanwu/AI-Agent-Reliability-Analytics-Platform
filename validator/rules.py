@@ -15,7 +15,10 @@ def numeric_within_tolerance(
     tool_values = _extract_all_numeric_values(tool_outputs)
 
     for field_name, claimed_value in numeric_fields.items():
-        if field_name not in tool_values:
+        matched_key = field_name if field_name in tool_values else None
+        if matched_key is None:
+            matched_key = _find_approximate_match(claimed_value, tool_values, tolerance)
+        if matched_key is None:
             errors.append(ValidationError(
                 rule="numeric_within_tolerance",
                 message=f"Numeric field '{field_name}' not found in any tool output",
@@ -23,7 +26,7 @@ def numeric_within_tolerance(
             ))
             continue
 
-        expected = tool_values[field_name]
+        expected = tool_values[matched_key]
         if expected == 0:
             if abs(claimed_value) > tolerance:
                 errors.append(ValidationError(

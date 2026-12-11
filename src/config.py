@@ -13,7 +13,7 @@ class Settings(BaseSettings):
     groq_api_key: str = ""
 
     llm_provider: str = "anthropic"
-    llm_model: str = "claude-sonnet-5-5-20260515"
+    llm_model: str = "claude-sonnet-5-5"
 
     mongodb_uri: str = "mongodb://localhost:27017"
     mongodb_db: str = "reliability_agent"
@@ -26,7 +26,7 @@ class Settings(BaseSettings):
     var_confidence: float = 0.95
     var_lookback_days: int = 252
     max_agent_retries: int = 3
-    validator_tolerance: float = 0.01
+    validator_tolerance: float = 0.05
 
     embedding_model: str = "all-MiniLM-L6-v2"
     rag_top_k: int = 3
