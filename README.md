@@ -2,6 +2,8 @@
 
 A markets decision agent with a **first-class reliability and evaluation layer**.
 
+**[Live Dashboard](https://ai-agent-reliability-analytics-platform-vf9ax5bva2amtifkmb5diq.streamlit.app/)** — View eval metrics, accuracy breakdowns, latency analysis, and ETL benchmark results.
+
 ## Core Principle
 
 > **The LLM routes and interprets; deterministic tools compute; an independent validator decides what may be returned.**
@@ -236,6 +238,19 @@ make benchmark   # replay 1,000 synthetic runs (15,400 events)
 | LLM latency p50 | 27,895ms |
 
 *The low accuracy reflects the free-tier model's limited tool-calling ability, not system quality. The 100% grounding rate proves the validator enforces correctly. Run `make eval` with Anthropic Claude for expected >80% accuracy.*
+
+## Live Dashboard
+
+The [Streamlit dashboard](https://ai-agent-reliability-analytics-platform-vf9ax5bva2amtifkmb5diq.streamlit.app/) is deployed on Streamlit Community Cloud and shows:
+
+- **Eval Metrics** — Top-level KPIs: accuracy, grounding rate, injection catch rate
+- **Accuracy by Question Type** — Bar chart + per-case breakdown across VaR, P&L, execution impact, and risk contribution
+- **Latency Breakdown** — Grouped bar chart (p50/p95/p99) and pie chart by stage (LLM, tools, validator)
+- **Per-Case Results** — Expandable detail for all 30 eval cases
+- **Injection Guard** — Confusion matrix showing true positives, true negatives, false positives
+- **ETL Pipeline Benchmark** — Gauge chart for throughput + stage latency breakdown
+
+The dashboard runs on static sample data with no backend required. When connected to MongoDB (via Docker Compose), it switches to live eval results automatically.
 
 ## Limitations
 
