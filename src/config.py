@@ -13,7 +13,7 @@ class Settings(BaseSettings):
     groq_api_key: str = ""
 
     llm_provider: str = "anthropic"
-    llm_model: str = "claude-sonnet-4-20250514"
+    llm_model: str = "claude-sonnet-5-5-20260515"
 
     mongodb_uri: str = "mongodb://localhost:27017"
     mongodb_db: str = "reliability_agent"
