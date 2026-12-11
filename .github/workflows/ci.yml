@@ -27,3 +27,6 @@ jobs:
 
       - name: Run tests
         run: python -m pytest tests/ -v --tb=short
+        env:
+          RA_LLM_PROVIDER: anthropic
+          RA_ANTHROPIC_API_KEY: ""
