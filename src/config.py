@@ -31,5 +31,7 @@ class Settings(BaseSettings):
     embedding_model: str = "all-MiniLM-L6-v2"
     rag_top_k: int = 3
 
+    market_data_source: str = "auto"  # "auto" (Parquet if available, else CSV), "csv", "real"
+
 
 settings = Settings()

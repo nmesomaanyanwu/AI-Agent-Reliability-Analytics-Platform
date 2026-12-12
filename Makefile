@@ -1,4 +1,4 @@
-.PHONY: test eval serve demo generate-data install lint benchmark etl-init
+.PHONY: test eval serve demo generate-data install lint benchmark etl-init ingest ingest-full market-benchmark market-stats
 
 install:
 	pip install -e ".[dev]"
@@ -29,3 +29,15 @@ benchmark:
 
 etl-init:
 	python3 -c "from etl.loader import init_schema; init_schema()"
+
+ingest:
+	python3 -m market_data ingest --universe minimal --start 2020-01-01
+
+ingest-full:
+	python3 -m market_data ingest --universe full --start 2000-01-01
+
+market-benchmark:
+	python3 -m market_data benchmark
+
+market-stats:
+	python3 -m market_data stats
