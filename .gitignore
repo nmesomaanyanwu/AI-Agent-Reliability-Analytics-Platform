@@ -14,3 +14,4 @@ venv/
 *.faiss
 *.pkl
 mongo_data/
+.claude/
